@@ -1,0 +1,7 @@
+node_modules/
+target/
+dist/
+.env
+*.log
+test-output.txt
+laptop-management-system/src/main/resources/application.properties
